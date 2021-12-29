@@ -81,4 +81,9 @@ Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_soft
 Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/mesh_check.pyscn).
 
 4. Load and run pyscn
+If successful, it will look like this.
+
+![vol_sur_check2](https://user-images.githubusercontent.com/96818662/147680130-ac32e37c-e42f-4438-b605-a12fe800f72d.png)
+
+
 
