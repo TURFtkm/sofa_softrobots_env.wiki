@@ -1,9 +1,9 @@
-# S0. Preparing the environment
+# S.0. Preparing the environment
 * Environment : VM VirtualBox
 * Guest OS : ubuntu18.04.5
 
 
-# S1. SOFA constraction
+# S.1. SOFA constraction
 1. Download the binaries of SOFA with SoftRobots plugins from  [GitHub(SoftRobots)](https://github.com/SofaDefrost/SoftRobots/releases) (I downloaded **SOFA_v20.12.02_Defrost_Linux.zip**) <br>
 `/home/user/sofa`
 
@@ -29,7 +29,7 @@ Add a plugin from the tab above the sofa window <br>
 ![plugin_manager](https://user-images.githubusercontent.com/96818662/147663106-7de8c20f-3434-4e1e-b85c-00c863bb478c.png)
 
 
-# S2. Create volume mesh file and surface mesh file
+# S.2. Create volume mesh file and surface mesh file
 1. Create a model in 3dCAD (Inventor, SolidWorks, FreeCad, ...) <br>
 Use your favorite software to create your model. <br>
 Export in **.stp**(.step) and **.stl** format. <br>
@@ -71,7 +71,7 @@ Export in **.vtk** format. <br>
 `VTK Options : Format : Binary` <br>
 
 
-# S3. Check the meshed model
+# S.3. Check the meshed model
 1. Create **.pyscn** file for checking **volume mesh file (.vtk)**<br>
 Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/mesh_check.pyscn).
 
@@ -104,7 +104,7 @@ Please follow the steps below to export. <br>
 ![vol_sur_check](https://user-images.githubusercontent.com/96818662/147681819-18a9f835-b5e2-4345-b3f2-3fb4c2231953.png)
 
 
-# S4 Simulate soft finger with cable
+# S.4 Simulate soft finger with cable
 1. Create a cable <br>
 Use this sample file : ["cable2.json"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/cable2.json). <br>
 Determine the coordinates of the cable from the dimensions of the model. <br>
@@ -118,7 +118,7 @@ Use this sample file : ["finger2_cable.pyscn"](https://github.com/TURFtkm/sofa_s
 ![grip_one2](https://user-images.githubusercontent.com/96818662/147692531-6af04ba7-90e8-42ac-82aa-7dd0e06a1b15.png)
 
 
-# S5 Simulate soft gripper with cable
+# S.5 Simulate soft gripper with cable
 1. Move fingers
 Use this sample file : ["triple_fingers.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/triple_fingers.pyscn), ["finger2.py"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/finger2.py), ["gripper2.py"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/gripper2.py) <br>
 "i" option, it will be automatically requested when "gripper2.py" is changed. <br>
