@@ -120,7 +120,7 @@ Use this sample file : ["finger2_cable.pyscn"](https://github.com/TURFtkm/sofa_s
 
 # S5 Simulate soft gripper with cable
 Use this sample file : ["triple_fingers.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/triple_fingers.pyscn), ["finger2.py"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/finger2.py), ["gripper2.py"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/gripper2.py) <br>
-"i" option, it will be automatically requested when "gripper2.py" is changed.
+"i" option, it will be automatically requested when "gripper2.py" is changed. <br>
 `$ runSofa -i`
 
 
