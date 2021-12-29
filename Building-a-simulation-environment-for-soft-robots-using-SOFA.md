@@ -34,7 +34,7 @@ Add a plugin from the tab above the sofa window <br>
 Use your favorite software to create your model. <br>
 Export in **.stp**(.step) and **.stl** format. <br>
 
-**note : Make sure the units of the export are in [mm] !** <br>
+**--- note : Make sure the units of the export are in [mm] ! ---** <br>
 
 ![3dcad](https://user-images.githubusercontent.com/96818662/147666624-4ec590ca-b4e8-4c41-9a45-6cd4551b7d2c.png)
 
@@ -75,9 +75,9 @@ Export in **.vtk** format. <br>
 1. Create **.pyscn** file for checking **volume mesh file (.vtk)**<br>
 Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/mesh_check.pyscn).
 
-**note : If you use your own pyscn, don't forget to write the following two lines first!**
-`import sys
-sys.path.append("/home/takumi/sofa/plugins/STLIB/python")` <br>
+**--- note : If you use your own pyscn, don't forget to write the following two lines first! ---**
+`import sys` <br>
+`sys.path.append("/home/takumi/sofa/plugins/STLIB/python")` <br>
 
 2. Load and run pyscn
 
@@ -87,13 +87,23 @@ sys.path.append("/home/takumi/sofa/plugins/STLIB/python")` <br>
 Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/mesh_check.pyscn).
 
 4. Load and run pyscn <br>
-If successful, it will look like this.
+If successful, it will look like this. <br>
 
 ![vol_sur_check2](https://user-images.githubusercontent.com/96818662/147680130-ac32e37c-e42f-4438-b605-a12fe800f72d.png)
 
-Failure Example 1 : 
+* Failure Example 1 : The orientation of the coordinate system is different<br>
+Recheck your modeling coordinate system. <br>
 
-Failure Example 2 : 
+![vol_sur_check3](https://user-images.githubusercontent.com/96818662/147681721-1e743526-bbc7-469d-9dcb-ca60a6a1d0ab.png)
 
+* Failure Example 2 : There is a gap between the coordinates of A and B. <br>
+This may be due to the fact that you are exporting .stl in 3d print and mode. <br>
+Please follow the steps below to export. <br>
+`File > Export > CAD Format > format : .stl` <br>
+
+![vol_sur_check](https://user-images.githubusercontent.com/96818662/147681819-18a9f835-b5e2-4345-b3f2-3fb4c2231953.png)
+
+
+# S4
 
 
