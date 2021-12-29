@@ -4,7 +4,7 @@
 
 
 # S1. SOFA constraction
-1. Download the binaries of SOFA with SoftRobots plugins from  [GitHub](https://github.com/SofaDefrost/SoftRobots/releases) (I downloaded **SOFA_v20.12.02_Defrost_Linux.zip**) <br>
+1. Download the binaries of SOFA with SoftRobots plugins from  [GitHub(SoftRobots)](https://github.com/SofaDefrost/SoftRobots/releases) (I downloaded **SOFA_v20.12.02_Defrost_Linux.zip**) <br>
 `/home/user/sofa`
 
 2. Install **libopengl0** <br>
@@ -36,6 +36,7 @@ Export in **.stp**(.step) and **.stl** format. <br>
 
 ![3dcad](https://user-images.githubusercontent.com/96818662/147666624-4ec590ca-b4e8-4c41-9a45-6cd4551b7d2c.png)
 
-
-2. Get the software you need to mesh
- (here we will use gmsh)
+2. Get the software you need to mesh (here we will use gmsh)
+`$ cd ~/Downloads` <br>
+`$ wget https://gmsh.info/bin/Linux/gmsh-4.9.2-Linux64.tgz` <br>
+`$ tar zxvf gmsh-4.9.2-Linux64.tgz` <br>
