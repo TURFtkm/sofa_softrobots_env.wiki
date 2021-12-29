@@ -37,7 +37,7 @@ Export in **.stp**(.step) and **.stl** format. <br>
 ![3dcad](https://user-images.githubusercontent.com/96818662/147666624-4ec590ca-b4e8-4c41-9a45-6cd4551b7d2c.png)
 
 2. Get the software you need to mesh <br>
-Here I will use [gmsh](https://gmsh.info)
+Here I will use [gmsh](https://gmsh.info). <br>
 `$ cd ~/Downloads` <br>
 `$ wget https://gmsh.info/bin/Linux/gmsh-4.9.2-Linux64.tgz` <br>
 `$ tar zxvf gmsh-4.9.2-Linux64.tgz` <br>
