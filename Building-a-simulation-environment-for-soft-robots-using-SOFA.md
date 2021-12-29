@@ -72,4 +72,5 @@ Export in **.vtk** format. <br>
 # S3. Check the meshed model
 1. Create **.pyscn** file for checking <br>
 Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/mesh_check.pyscn).
+
 2. Load and run scn
