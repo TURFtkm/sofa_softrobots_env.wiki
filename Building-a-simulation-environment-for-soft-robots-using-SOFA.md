@@ -104,6 +104,11 @@ Please follow the steps below to export. <br>
 ![vol_sur_check](https://user-images.githubusercontent.com/96818662/147681819-18a9f835-b5e2-4345-b3f2-3fb4c2231953.png)
 
 
-# S4
+# S4 Simulate soft gripper with cable
+1. 
+
+2. 
+
+3.
 
 
