@@ -10,9 +10,9 @@
 `sudo apt install libopengl0`
 
 3. Install the necessary packages <br>
-`sudo add-apt-repository ppa:deadsnakes/ppa`
-`sudo apt-get update`
-`sudo apt install python2.7-dev python-pip`
+`sudo add-apt-repository ppa:deadsnakes/ppa` <br>
+`sudo apt-get update` <br>
+`sudo apt install python2.7-dev python-pip` <br>
 `python2.7 -m pip install --upgrade "pip < 21.0" && python2.7 -m pip install "numpy < 1.17" "scipy < 1.3"`
 
 
