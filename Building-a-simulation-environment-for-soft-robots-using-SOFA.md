@@ -31,7 +31,7 @@ Add a plugin from the tab above the sofa window <br>
 
 # S2. Create models
 1. Create a model in 3dCAD (Inventor, SolidWorks, FreeCad, ...) <br>
-Use your favorite software to create your model.
+Use your favorite software to create your model. <br>
 Export in **.stp**(.step) and **.stl** format.
 
 2. Mesh the model
