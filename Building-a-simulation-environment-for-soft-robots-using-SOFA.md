@@ -70,10 +70,11 @@ Export in **.vtk** format. <br>
 
 
 # S3. Check the meshed model
-1. Create **.pyscn** file for checking <br>
+1. Create **.pyscn** file for checking **volume mesh file (.vtk)**<br>
 Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/mesh_check.pyscn).
 
 2. Load and run pyscn
 ![mesh_pyscn](https://user-images.githubusercontent.com/96818662/147674640-2f1dae96-9250-4c15-899f-0630b5b10a37.png)
 
-3. 
+3. Create **.pyscn** file for checking the consistency of the coordinate systems of **volume mesh file (.vtk)** and **surface mesh file (.stl)**<br>
+Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/mesh_check.pyscn).
