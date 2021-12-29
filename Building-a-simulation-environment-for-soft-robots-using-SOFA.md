@@ -79,3 +79,6 @@ Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_soft
 
 3. Create **.pyscn** file for checking the consistency of the coordinate systems of **volume mesh file (.vtk)** and **surface mesh file (.stl)**<br>
 Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/mesh_check.pyscn).
+
+4. Load and run pyscn
+
