@@ -62,6 +62,5 @@ Import STEP file from the tab above the Gmsh window <br>
 4. Export to volume mesh file <br>
 Export in **.stp**(.step) and **.stl** format. <br>
 `File > Export...` <br>
-`Format : Mesh-VTK(*.vtk) <br>
-Filename : filename.vtk` <br>
+`Format : Mesh-VTK(*.vtk), Filename : filename.vtk` <br>
 
