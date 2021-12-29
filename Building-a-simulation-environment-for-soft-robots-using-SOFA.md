@@ -41,9 +41,19 @@ Here I will use [gmsh](https://gmsh.info). <br>
 `$ cd ~/Downloads` <br>
 `$ wget https://gmsh.info/bin/Linux/gmsh-4.9.2-Linux64.tgz` <br>
 `$ tar zxvf gmsh-4.9.2-Linux64.tgz` <br>
-`$ cd gmsh-4.9.2-Linux` <br>
+`$ cd gmsh-4.9.2-Linux64` <br>
 `$ sudo su` <br>
 `$ cp bin/gmsh /usr/bin/` <br>
 `$ cp -r share/doc/gmsh /usr/share/doc/` <br>
 `$ cp share/man/man1/gmsh.1 /usr/share/man/man1/` <br>
 `$ gmsh -version` <br>
+
+2. 3d mesh <br>
+Run Gmsh
+`$ gmsh`
+Import STEP file from the tab above the Gmsh window <br>
+`File > Merge...` <br>
+
+![gmsh_marge](https://user-images.githubusercontent.com/96818662/147668792-55de3545-cb4c-4a08-bb23-c44bc1bf4876.png)
+
+3.
