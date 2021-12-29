@@ -73,4 +73,7 @@ Export in **.vtk** format. <br>
 1. Create **.pyscn** file for checking <br>
 Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/mesh_check.pyscn).
 
-2. Load and run scn
+2. Load and run pyscn
+![mesh_pyscn](https://user-images.githubusercontent.com/96818662/147674640-2f1dae96-9250-4c15-899f-0630b5b10a37.png)
+
+3. 
