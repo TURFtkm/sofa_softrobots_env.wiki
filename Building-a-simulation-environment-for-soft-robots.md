@@ -15,7 +15,13 @@
 `$ sudo apt install python2.7-dev python-pip` <br>
 `$ python2.7 -m pip install --upgrade "pip < 21.0" && python2.7 -m pip install "numpy < 1.17" "scipy < 1.3"` <br>
 
-4.Launch **runSofa**
-`VirtualBox:~/sofa$ ./bin/runSofa`
+4. Launch **runSofa** <br>
+`$ ./sofa/bin/runSofa` <br>
 
+5. Manage plugins <br>
+Add a plugin from the tab above the sofa window <br>
+`Edit > Plugin Manager... > Add...` <br>
+`home/sofa/share/sofa/plugins/SofaPython/lib/libSofaPython.so` <br>
+`home/sofa/share/sofa/plugins/SoftRobots/lib/libSoftRobots.so` <br>
+`home/sofa/share/sofa/plugins/STLIB/lib/libSTLIB.so` <br>
 
