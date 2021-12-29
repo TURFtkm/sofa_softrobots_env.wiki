@@ -104,7 +104,7 @@ Please follow the steps below to export. <br>
 ![vol_sur_check](https://user-images.githubusercontent.com/96818662/147681819-18a9f835-b5e2-4345-b3f2-3fb4c2231953.png)
 
 
-# S.4 Simulate soft finger with cable
+# S.4. Simulate soft finger with cable
 1. Create a cable <br>
 Use this sample file : ["cable2.json"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/cable2.json). <br>
 Determine the coordinates of the cable from the dimensions of the model. <br>
@@ -118,7 +118,7 @@ Use this sample file : ["finger2_cable.pyscn"](https://github.com/TURFtkm/sofa_s
 ![grip_one2](https://user-images.githubusercontent.com/96818662/147692531-6af04ba7-90e8-42ac-82aa-7dd0e06a1b15.png)
 
 
-# S.5 Simulate soft gripper with cable
+# S.5. Simulate soft gripper with cable
 1. Move fingers
 Use this sample file : ["triple_fingers.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/triple_fingers.pyscn), ["finger2.py"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/finger2.py), ["gripper2.py"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/gripper2.py) <br>
 "i" option, it will be automatically requested when "gripper2.py" is changed. <br>
