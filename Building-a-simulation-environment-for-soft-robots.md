@@ -2,6 +2,7 @@
 * Environment : VM VirtualBox
 * Guest OS : ubuntu18.04.5
 
+
 # S1. SOFA constraction
 1. Download the binaries of SOFA with SoftRobots plugins from  [GitHub](https://github.com/SofaDefrost/SoftRobots/releases) (I downloaded **SOFA_v20.12.02_Defrost_Linux.zip**) <br>
 `/home/user/sofa`
@@ -24,6 +25,8 @@ Add a plugin from the tab above the sofa window <br>
 `/home/sofa/share/sofa/plugins/SofaPython/lib/libSofaPython.so` <br>
 `/home/sofa/share/sofa/plugins/SoftRobots/lib/libSoftRobots.so` <br>
 `/home/sofa/share/sofa/plugins/STLIB/lib/libSTLIB.so` <br>
-![plugin_manager](https://user-images.githubusercontent.com/96818662/147662817-ad5852eb-3aff-4ad5-a870-bb876370e69d.png)
+
+![plugin_manager](https://user-images.githubusercontent.com/96818662/147663106-7de8c20f-3434-4e1e-b85c-00c863bb478c.png)
+
 
 # S2. Create models
