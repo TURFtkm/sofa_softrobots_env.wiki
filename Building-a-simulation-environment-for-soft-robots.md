@@ -21,7 +21,8 @@
 5. Manage plugins <br>
 Add a plugin from the tab above the sofa window <br>
 `Edit > Plugin Manager... > Add...` <br>
-`home/sofa/share/sofa/plugins/SofaPython/lib/libSofaPython.so` <br>
-`home/sofa/share/sofa/plugins/SoftRobots/lib/libSoftRobots.so` <br>
-`home/sofa/share/sofa/plugins/STLIB/lib/libSTLIB.so` <br>
+`/home/sofa/share/sofa/plugins/SofaPython/lib/libSofaPython.so` <br>
+`/home/sofa/share/sofa/plugins/SoftRobots/lib/libSoftRobots.so` <br>
+`/home/sofa/share/sofa/plugins/STLIB/lib/libSTLIB.so` <br>
 
+# S2. Create models
