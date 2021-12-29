@@ -24,6 +24,6 @@ Add a plugin from the tab above the sofa window <br>
 `/home/sofa/share/sofa/plugins/SofaPython/lib/libSofaPython.so` <br>
 `/home/sofa/share/sofa/plugins/SoftRobots/lib/libSoftRobots.so` <br>
 `/home/sofa/share/sofa/plugins/STLIB/lib/libSTLIB.so` <br>
-![](https://drive.google.com/file/d/1Sw8euqiISzaA5YqZtGQbzizqEe0R34Gj/view?usp=sharing)
+![plugin_manager](https://user-images.githubusercontent.com/96818662/147662817-ad5852eb-3aff-4ad5-a870-bb876370e69d.png)
 
 # S2. Create models
