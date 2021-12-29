@@ -54,17 +54,20 @@ Import STEP file from the tab above the Gmsh window <br>
 `File > Merge...` <br>
 
 3. 3d mesh <br>
+
+
 3d mesh from the tree on left side <br>
 `Modules > Mesh > 3D` <br>
 
 ![gmsh_3dmesh](https://user-images.githubusercontent.com/96818662/147669478-de0c3eda-34cb-4f26-ba2e-931aa6062dcd.png)
 
 4. Export to volume mesh file <br>
-Export in **.vtk**** format. <br>
+Export in **.vtk** format. <br>
 `File > Export...` <br>
 `Format : Mesh-VTK(*.vtk), Filename : filename.vtk` <br>
 
 
 # S3. Check the meshed model
-1. Create **.scn** file for checking
-1.Load and run scn
+1. Create **.pyscn** file for checking
+Use this sample file : .
+2. Load and run scn
