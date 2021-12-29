@@ -105,8 +105,12 @@ Please follow the steps below to export. <br>
 
 
 # S4 Simulate soft gripper with cable
-1. 
-Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/volume_surface_check.pyscn).
+1. Create a cable <br>
+Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/volume_surface_check.pyscn). <br>
+Determine the coordinates of the cable from the dimensions of the model. <br>
+
+![cable](https://user-images.githubusercontent.com/96818662/147691793-65eae474-4b93-4cbc-b0dd-011510aa1c5e.png)
+
 
 2. 
 
