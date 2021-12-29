@@ -1,7 +1,18 @@
-# 0. Preparing the environment
+# S0. Preparing the environment
 * Environment : VM VirtualBox
 * Guest OS : ubuntu18.04.5
 
-# 1. SOFA constraction
-Download the binaries of SOFA with plugins, including SoftRobots from  [GitHub](https://github.com/SofaDefrost/SoftRobots/releases) <br>
-`sudo`
+# S1. SOFA constraction
+1. Download the binaries of SOFA with plugins, including SoftRobots from  [GitHub](https://github.com/SofaDefrost/SoftRobots/releases) (I downloaded **SOFA_v20.12.02_Defrost_Linux.zip**) <br>
+`/home/user/sofa`
+
+2. Install **libopengl0** <br>
+`sudo apt install libopengl0`
+
+3. Install the necessary packages <br>
+`sudo add-apt-repository ppa:deadsnakes/ppa`
+`sudo apt-get update`
+`sudo apt install python2.7-dev python-pip`
+`python2.7 -m pip install --upgrade "pip < 21.0" && python2.7 -m pip install "numpy < 1.17" "scipy < 1.3"`
+
+
