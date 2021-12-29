@@ -84,7 +84,7 @@ Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_soft
 ![mesh_pyscn](https://user-images.githubusercontent.com/96818662/147675361-135c3657-86d6-41fd-ba77-d9d80bded4be.png)
 
 3. Create **.pyscn** file for checking the consistency of the coordinate systems of **volume mesh file (.vtk)** and **surface mesh file (.stl)**<br>
-Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/mesh_check.pyscn).
+Use this sample file : ["volume_surface_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/volume_surface_check.pyscn).
 
 4. Load and run pyscn <br>
 If successful, it will look like this. <br>
@@ -106,6 +106,7 @@ Please follow the steps below to export. <br>
 
 # S4 Simulate soft gripper with cable
 1. 
+Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/volume_surface_check.pyscn).
 
 2. 
 
