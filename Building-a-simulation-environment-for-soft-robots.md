@@ -30,3 +30,6 @@ Add a plugin from the tab above the sofa window <br>
 
 
 # S2. Create models
+1. Create a model in 3dCAD (Inventor, SolidWorks, FreeCad, ...)
+
+2. 
