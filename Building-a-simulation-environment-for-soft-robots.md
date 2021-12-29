@@ -15,4 +15,7 @@
 `$ sudo apt install python2.7-dev python-pip` <br>
 `$ python2.7 -m pip install --upgrade "pip < 21.0" && python2.7 -m pip install "numpy < 1.17" "scipy < 1.3"` <br>
 
+4.Launch **runSofa**
+`VirtualBox:~/sofa$ ./bin/runSofa`
+
 
