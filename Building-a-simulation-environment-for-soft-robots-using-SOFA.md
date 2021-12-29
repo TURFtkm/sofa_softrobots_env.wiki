@@ -41,9 +41,9 @@ Here I will use [gmsh](https://gmsh.info). <br>
 `$ cd ~/Downloads` <br>
 `$ wget https://gmsh.info/bin/Linux/gmsh-4.9.2-Linux64.tgz` <br>
 `$ tar zxvf gmsh-4.9.2-Linux64.tgz` <br>
-`$ cd gmsh-4.9.2-Linux`
-`$ sudo su`
-`$ cp bin/gmsh /usr/bin/`
-`$ cp -r share/doc/gmsh /usr/share/doc/`
-`$ cp share/man/man1/gmsh.1 /usr/share/man/man1/`
-`$ gmsh -version`
+`$ cd gmsh-4.9.2-Linux` <br>
+`$ sudo su` <br>
+`$ cp bin/gmsh /usr/bin/` <br>
+`$ cp -r share/doc/gmsh /usr/share/doc/` <br>
+`$ cp share/man/man1/gmsh.1 /usr/share/man/man1/` <br>
+`$ gmsh -version` <br>
