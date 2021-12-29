@@ -54,8 +54,8 @@ Import STEP file from the tab above the Gmsh window <br>
 `File > Merge...` <br>
 
 3. 3d mesh <br>
-
-
+Import STEP file from the tab above the Gmsh window <br>
+`Tools > Options > Mesh > 2D element faces : ON` <br>
 3d mesh from the tree on left side <br>
 `Modules > Mesh > 3D` <br>
 
