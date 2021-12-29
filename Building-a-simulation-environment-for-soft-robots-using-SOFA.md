@@ -59,7 +59,7 @@ Import STEP file from the tab above the Gmsh window <br>
 3d mesh from the tree on left side <br>
 `Modules > Mesh > 3D` <br>
 
-![gmsh_3dmesh](https://user-images.githubusercontent.com/96818662/147669478-de0c3eda-34cb-4f26-ba2e-931aa6062dcd.png)
+![gmsh_3dmesh2](https://user-images.githubusercontent.com/96818662/147673320-e52705d0-d599-427a-bfcb-d00309507f17.png)
 
 4. Export to volume mesh file <br>
 Export in **.vtk** format. <br>
