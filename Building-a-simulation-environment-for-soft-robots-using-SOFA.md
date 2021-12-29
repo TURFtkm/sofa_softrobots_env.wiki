@@ -114,6 +114,9 @@ Determine the coordinates of the cable from the dimensions of the model. <br>
 2. Simulate single soft gripper
 Use this sample file : ["finger2_cable.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/finger2_cable.pyscn). <br>
 
+![grip_one1](https://user-images.githubusercontent.com/96818662/147692498-5647fa0c-a22c-4046-931c-bbd8fecdbbff.png)
+![grip_one2](https://user-images.githubusercontent.com/96818662/147692531-6af04ba7-90e8-42ac-82aa-7dd0e06a1b15.png)
+
 3.
 
 
