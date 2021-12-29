@@ -96,8 +96,8 @@ Recheck your modeling coordinate system. <br>
 
 ![vol_sur_check3](https://user-images.githubusercontent.com/96818662/147681721-1e743526-bbc7-469d-9dcb-ca60a6a1d0ab.png)
 
-* Failure Example 2 : There is a gap between the coordinates of A and B. <br>
-This may be due to the fact that you are exporting .stl in 3d print and mode. <br>
+* Failure Example 2 : There is a gap between the coordinates of Volume mesh model and Surface mesh model. <br>
+This may be due to the fact that you are exporting .stl in 3d print mode. <br>
 Please follow the steps below to export. <br>
 `File > Export > CAD Format > format : .stl` <br>
 
