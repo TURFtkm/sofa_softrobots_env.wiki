@@ -66,7 +66,7 @@ Import STEP file from the tab above the Gmsh window <br>
 Export in **.vtk** format. <br>
 `File > Export...` <br>
 `Format : Mesh-VTK(*.vtk), Filename : filename.vtk` <br>
-`VTK Options : Format : **Binary**` <br>
+`VTK Options : Format : Binary` <br>
 
 
 # S3. Check the meshed model
