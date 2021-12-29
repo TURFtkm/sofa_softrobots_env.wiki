@@ -56,3 +56,8 @@ Import STEP file from the tab above the Gmsh window <br>
 ![gmsh_marge](https://user-images.githubusercontent.com/96818662/147668792-55de3545-cb4c-4a08-bb23-c44bc1bf4876.png)
 
 3.3d mesh
+3d mesh from the tree on left side <br>
+`Modules > Mesh > 3D` <br>
+
+![gmsh_3dmesh](https://user-images.githubusercontent.com/96818662/147669478-de0c3eda-34cb-4f26-ba2e-931aa6062dcd.png)
+
