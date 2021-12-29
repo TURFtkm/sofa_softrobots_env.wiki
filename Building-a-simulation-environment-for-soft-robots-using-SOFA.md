@@ -75,7 +75,7 @@ Export in **.vtk** format. <br>
 1. Create **.pyscn** file for checking **volume mesh file (.vtk)**<br>
 Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/mesh_check.pyscn).
 
-**--- note : If you use your own pyscn, don't forget to write the following two lines first! ---**
+**--- note : If you use your own pyscn, don't forget to write the following two lines first! ---** <br>
 `import sys` <br>
 `sys.path.append("/home/takumi/sofa/plugins/STLIB/python")` <br>
 
