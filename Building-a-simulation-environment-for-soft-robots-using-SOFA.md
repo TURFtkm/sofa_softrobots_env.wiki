@@ -34,6 +34,8 @@ Add a plugin from the tab above the sofa window <br>
 Use your favorite software to create your model. <br>
 Export in **.stp**(.step) and **.stl** format. <br>
 
+**note : Make sure the units of the export are in [mm] !** <br>
+
 ![3dcad](https://user-images.githubusercontent.com/96818662/147666624-4ec590ca-b4e8-4c41-9a45-6cd4551b7d2c.png)
 
 2. Get the software you need to mesh <br>
@@ -73,6 +75,10 @@ Export in **.vtk** format. <br>
 1. Create **.pyscn** file for checking **volume mesh file (.vtk)**<br>
 Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/mesh_check.pyscn).
 
+**note : If you use your own pyscn, don't forget to write the following two lines first!**
+`import sys
+sys.path.append("/home/takumi/sofa/plugins/STLIB/python")` <br>
+
 2. Load and run pyscn
 
 ![mesh_pyscn](https://user-images.githubusercontent.com/96818662/147675361-135c3657-86d6-41fd-ba77-d9d80bded4be.png)
@@ -84,6 +90,10 @@ Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_soft
 If successful, it will look like this.
 
 ![vol_sur_check2](https://user-images.githubusercontent.com/96818662/147680130-ac32e37c-e42f-4438-b605-a12fe800f72d.png)
+
+Failure Example 1 : 
+
+Failure Example 2 : 
 
 
 
