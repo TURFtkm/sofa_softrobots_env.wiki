@@ -32,7 +32,10 @@ Add a plugin from the tab above the sofa window <br>
 # S2. Create volume mesh file and surface mesh file
 1. Create a model in 3dCAD (Inventor, SolidWorks, FreeCad, ...) <br>
 Use your favorite software to create your model. <br>
-Export in **.stp**(.step) and **.stl** format.
+Export in **.stp**(.step) and **.stl** format. <br>
+
+![3dcad](https://user-images.githubusercontent.com/96818662/147666624-4ec590ca-b4e8-4c41-9a45-6cd4551b7d2c.png)
+
 
 2. Get the software you need to mesh
  (here we will use gmsh)
