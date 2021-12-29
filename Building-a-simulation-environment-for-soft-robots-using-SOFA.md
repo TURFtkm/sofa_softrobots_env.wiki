@@ -29,9 +29,10 @@ Add a plugin from the tab above the sofa window <br>
 ![plugin_manager](https://user-images.githubusercontent.com/96818662/147663106-7de8c20f-3434-4e1e-b85c-00c863bb478c.png)
 
 
-# S2. Create models
+# S2. Create voluMemeshFile and surfaceMeshFile
 1. Create a model in 3dCAD (Inventor, SolidWorks, FreeCad, ...) <br>
 Use your favorite software to create your model. <br>
 Export in **.stp**(.step) and **.stl** format.
 
-2. Mesh the model
+2. Get the software you need to mesh
+ (here we will use gmsh)
