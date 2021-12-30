@@ -127,8 +127,7 @@ Use this sample file : ["triple_fingers.pyscn"](https://github.com/TURFtkm/sofa_
 ![gripper](https://user-images.githubusercontent.com/96818662/147696883-85f79912-4a42-44ed-bcee-8b5221e101f1.png)
 
 2. Grasping a object <br>
-Use this sample file : ["grasping.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/grasping.pyscn), ["finger2.py"]
-
+Use this sample file : ["grasping.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/grasping.pyscn)
 
 
 
