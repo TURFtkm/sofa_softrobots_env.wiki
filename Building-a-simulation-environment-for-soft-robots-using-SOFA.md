@@ -122,13 +122,15 @@ Use this sample file : ["finger2_cable.pyscn"](https://github.com/TURFtkm/sofa_s
 1. Move fingers <br>
 Use this sample file : ["triple_fingers.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/triple_fingers.pyscn), ["finger2.py"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/finger2.py), ["gripper2.py"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/gripper2.py) <br>
 "i" option, it will be automatically requested when "gripper2.py" is changed. <br>
-`$ ./runSofa -i`
+`$ ./runSofa -i` <br>
+Press `Ctrl` and `+`or`-` to operate the finger.
 
 ![gripper](https://user-images.githubusercontent.com/96818662/147696883-85f79912-4a42-44ed-bcee-8b5221e101f1.png)
 
 2. Grasping a object <br>
 Use this sample file : ["grasping.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/grasping.pyscn)
-
+Press `Ctrl` and `+`or`-` to operate the finger.
+Press `Ctrl` and `Arrow key` to move the gripper.
 
 
 
