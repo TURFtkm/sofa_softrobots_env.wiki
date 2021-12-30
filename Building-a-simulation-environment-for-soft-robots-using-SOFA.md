@@ -132,4 +132,5 @@ Use this sample file : ["grasping.pyscn"](https://github.com/TURFtkm/sofa_softro
 Press `Ctrl` and `+`or`-` to operate the finger.
 Press `Ctrl` and `Arrow key` to move the gripper.
 
-![grasping](https://user-images.githubusercontent.com/96818662/147734563-ebcaacb3-ee80-4cef-b6d4-79cd51ec7e95.gif)
+![grasping](https://user-images.githubusercontent.com/96818662/147734848-d927af56-1aab-4b7a-aea0-684355bbb806.gif)
+
