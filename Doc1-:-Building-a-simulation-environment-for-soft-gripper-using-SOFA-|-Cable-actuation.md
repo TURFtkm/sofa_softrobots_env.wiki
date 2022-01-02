@@ -61,11 +61,7 @@ Import STEP file from the tab above the Gmsh window
 `File > Merge...`
 To make the elements more visible, you can change the settings.  
 `Tools > Options > Mesh > 2D element faces : ON`  
-The size of the element can be set in the following items.  
-`Tools > Options > Mesh > General > Min/Max element size`  
 
-
-![mesh_size](https://user-images.githubusercontent.com/96818662/147881682-f2ef53ad-5890-4eb2-ab01-f4d754befeae.png)
 
 ![gmsh_3dmesh2](https://user-images.githubusercontent.com/96818662/147673320-e52705d0-d599-427a-bfcb-d00309507f17.png)
 
