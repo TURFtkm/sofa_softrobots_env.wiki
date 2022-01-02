@@ -81,7 +81,7 @@ Export in **.vtk** format.
 
 # S.3. Check the meshed model
 1. Create **.pyscn** file for checking **volume mesh file (.vtk)**  
-Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/mesh_check.pyscn).  
+Use the sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/soft_gripper/mesh_check.pyscn).  
 
 **--- note : If you use your own pyscn, don't forget to write the following two lines first! ---**  
 `import sys`  
