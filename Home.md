@@ -8,3 +8,4 @@ I will work on the minimum tasks required for this. <br>
 For more detailed information, please refer to the following <br>
 [1] [SOFA Documentaion](https://www.sofa-framework.org/community/doc/) <br>
 [2] [SOFA Forum](https://www.sofa-framework.org/community/forum/section/sofa/) <br>
+[3] [soft robotic toolkit DOCUMENTS](https://softroboticstoolkit.com/sofa)
