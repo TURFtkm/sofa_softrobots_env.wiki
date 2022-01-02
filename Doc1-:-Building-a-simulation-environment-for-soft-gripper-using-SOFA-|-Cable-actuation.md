@@ -4,7 +4,8 @@
 
 
 # S.1. SOFA constraction
-1. Download the binaries of SOFA with SoftRobots plugins from  [GitHub(SoftRobots)](https://github.com/SofaDefrost/SoftRobots/releases) (I downloaded **SOFA_v20.12.02_Defrost_Linux.zip**)  
+1. Download the binaries of SOFA with SoftRobots plugins from  [GitHub(SoftRobots)](https://github.com/SofaDefrost/SoftRobots/releases)  
+(I downloaded **SOFA_v20.12.02_Defrost_Linux.zip**)  
 `/home/user/sofa`
 
 2. Install **libopengl0**  
@@ -96,41 +97,41 @@ Recheck your modeling coordinate system.
 
 ![vol_sur_check3](https://user-images.githubusercontent.com/96818662/147681721-1e743526-bbc7-469d-9dcb-ca60a6a1d0ab.png)
 
-* Failure Example 2 : There is a gap between the coordinates of Volume mesh model and Surface mesh model. <br>
-This may be due to the fact that you are exporting .stl in 3d print mode. <br>
-Please follow the steps below to export. <br>
-`File > Export > CAD Format > format : .stl` <br>
+* Failure Example 2 : There is a gap between the coordinates of Volume mesh model and Surface mesh model.  
+This may be due to the fact that you are exporting .stl in 3d print mode.  
+Please follow the steps below to export.  
+`File > Export > CAD Format > format : .stl`  
 
-![vol_sur_check](https://user-images.githubusercontent.com/96818662/147681819-18a9f835-b5e2-4345-b3f2-3fb4c2231953.png)
+![vol_sur_check](https://user-images.githubusercontent.com/96818662/147681819-18a9f835-b5e2-4345-b3f2-3fb4c2231953.png)  
 
 
 # S.4. Simulate soft finger with cable
-1. Create a cable <br>
-Use this sample file : ["cable2.json"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/cable2.json). <br>
-Determine the coordinates of the cable from the dimensions of the model. <br>
+1. Create a cable  
+Use this sample file : ["cable2.json"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/cable2.json).  
+Determine the coordinates of the cable from the dimensions of the model.  
 
 ![cable](https://user-images.githubusercontent.com/96818662/147691793-65eae474-4b93-4cbc-b0dd-011510aa1c5e.png)
 
-2. Simulate single soft gripper <br>
-Use this sample file : ["finger2_cable.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/finger2_cable.pyscn). <br>
+2. Simulate single soft gripper  
+Use this sample file : ["finger2_cable.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/finger2_cable.pyscn).  
 
 ![grip_one1](https://user-images.githubusercontent.com/96818662/147692498-5647fa0c-a22c-4046-931c-bbd8fecdbbff.png)
 ![grip_one2](https://user-images.githubusercontent.com/96818662/147692531-6af04ba7-90e8-42ac-82aa-7dd0e06a1b15.png)
 
 
 # S.5. Simulate soft gripper with cable
-1. Move fingers <br>
-Use this sample file : ["triple_fingers.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/triple_fingers.pyscn), ["finger2.py"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/finger2.py), ["gripper2.py"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/gripper2.py) <br>
-"i" option, it will be automatically requested when "gripper2.py" is changed. <br>
-`$ ./runSofa -i` <br>
-Press `Ctrl` and `+`or`-` to operate the finger.
+1. Move fingers  
+Use this sample file : ["triple_fingers.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/triple_fingers.pyscn), ["finger2.py"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/finger2.py), ["gripper2.py"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/gripper2.py)  
+"i" option, it will be automatically requested when "gripper2.py" is changed.  
+`$ ./runSofa -i`  
+Press `Ctrl` and `+`or`-` to operate the finger.  
 
-![gripper](https://user-images.githubusercontent.com/96818662/147696883-85f79912-4a42-44ed-bcee-8b5221e101f1.png)
+![gripper](https://user-images.githubusercontent.com/96818662/147696883-85f79912-4a42-44ed-bcee-8b5221e101f1.png)  
 
-2. Grasping a object <br>
-Use this sample file : ["grasping.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/grasping.pyscn)
-Press `Ctrl` and `+`or`-` to operate the finger.
-Press `Ctrl` and `Arrow key` to move the gripper.
+2. Grasping a object  
+Use this sample file : ["grasping.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/grasping.pyscn)  
+Press `Ctrl` and `+`or`-` to operate the finger.  
+Press `Ctrl` and `Arrow key` to move the gripper.  
 
-![grasping](https://user-images.githubusercontent.com/96818662/147734848-d927af56-1aab-4b7a-aea0-684355bbb806.gif)
+![grasping](https://user-images.githubusercontent.com/96818662/147734848-d927af56-1aab-4b7a-aea0-684355bbb806.gif)  
 
