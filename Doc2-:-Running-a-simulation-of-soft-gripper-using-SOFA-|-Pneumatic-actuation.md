@@ -1,3 +1,5 @@
+This document is for those who have read doc1.  
+
 # S.1. Create volume mesh file and surface mesh file
 1. Use your favorite software to create your model.  
 Export in .stp(.step) and .stl format.  
