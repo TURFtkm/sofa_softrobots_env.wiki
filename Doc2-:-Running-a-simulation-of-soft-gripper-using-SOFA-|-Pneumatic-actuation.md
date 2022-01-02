@@ -30,5 +30,6 @@ mesh_model_2 : chamber
 3. Export to volume mesh file  
 
 
-# S.1. STEP1 
-1. 
+# S.1. Load mesh model and Create object 
+1. Create body model  
+Use this sample file : 
