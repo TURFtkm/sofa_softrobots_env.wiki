@@ -58,7 +58,7 @@ Import STEP file from the tab above the Gmsh window
 
 3. Mesh setting  
 Import STEP file from the tab above the Gmsh window  
-`File > Merge...`
+`File > Merge...`  
 To make the elements more visible, you can change the settings.  
 `Tools > Options > Mesh > 2D element faces : ON`  
 
