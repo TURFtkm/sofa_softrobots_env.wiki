@@ -7,34 +7,34 @@
 1. Download the binaries of SOFA with SoftRobots plugins from  [GitHub(SoftRobots)](https://github.com/SofaDefrost/SoftRobots/releases) (I downloaded **SOFA_v20.12.02_Defrost_Linux.zip**)  
 `/home/user/sofa`
 
-2. Install **libopengl0** <br>
-`$ sudo apt install libopengl0`
+2. Install **libopengl0**  
+`$ sudo apt install libopengl0`  
 
-3. Install the necessary packages <br>
-`$ sudo add-apt-repository ppa:deadsnakes/ppa` <br>
-`$ sudo apt-get update` <br>
-`$ sudo apt install python2.7-dev python-pip` <br>
-`$ python2.7 -m pip install --upgrade "pip < 21.0" && python2.7 -m pip install "numpy < 1.17" "scipy < 1.3"` <br>
+3. Install the necessary packages  
+`$ sudo add-apt-repository ppa:deadsnakes/ppa`  
+`$ sudo apt-get update`  
+`$ sudo apt install python2.7-dev python-pip`  
+`$ python2.7 -m pip install --upgrade "pip < 21.0" && python2.7 -m pip install "numpy < 1.17" "scipy < 1.3"`  
 
-4. Launch **runSofa** <br>
-`$ ./sofa/bin/runSofa` <br>
+4. Launch **runSofa**  
+`$ ./sofa/bin/runSofa`  
 
 5. Manage plugins <br>
-Add a plugin from the tab above the sofa window <br>
-`Edit > Plugin Manager... > Add...` <br>
-`/home/sofa/share/sofa/plugins/SofaPython/lib/libSofaPython.so` <br>
-`/home/sofa/share/sofa/plugins/SoftRobots/lib/libSoftRobots.so` <br>
-`/home/sofa/share/sofa/plugins/STLIB/lib/libSTLIB.so` <br>
+Add a plugin from the tab above the sofa window  
+`Edit > Plugin Manager... > Add...`  
+`/home/sofa/share/sofa/plugins/SofaPython/lib/libSofaPython.so`  
+`/home/sofa/share/sofa/plugins/SoftRobots/lib/libSoftRobots.so`  
+`/home/sofa/share/sofa/plugins/STLIB/lib/libSTLIB.so`  
 
 ![plugin_manager](https://user-images.githubusercontent.com/96818662/147663106-7de8c20f-3434-4e1e-b85c-00c863bb478c.png)
 
 
 # S.2. Create volume mesh file and surface mesh file
-1. Create a model in 3dCAD (Inventor, SolidWorks, FreeCad, ...) <br>
-Use your favorite software to create your model. <br>
-Export in **.stp**(.step) and **.stl** format. <br>
+1. Create a model in 3dCAD (Inventor, SolidWorks, FreeCad, ...)  
+Use your favorite software to create your model.  
+Export in **.stp**(.step) and **.stl** format.  
 
-**--- note : Make sure the units of the export are in [mm] ! ---** <br>
+**--- note : Make sure the units of the export are in [mm] ! ---**  
 
 ![3dcad](https://user-images.githubusercontent.com/96818662/147666624-4ec590ca-b4e8-4c41-9a45-6cd4551b7d2c.png)
 
