@@ -1,6 +1,6 @@
 This document is for those who have read doc1.  
 
-# S.1. Create volume mesh file and surface mesh file
+# S.0. Create volume mesh file and surface mesh file
 1. Use your favorite software to create your model.  
 Export in .stp(.step) and .stl format.  
 
@@ -28,3 +28,7 @@ mesh_model_2 : chamber
 ![chamber_mesh](https://user-images.githubusercontent.com/96818662/147882083-9628fa4b-85a4-440c-8226-d660473077bf.png)
 
 3. Export to volume mesh file  
+
+
+# S.1. STEP1 
+1. 
