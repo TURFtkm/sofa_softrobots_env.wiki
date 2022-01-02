@@ -13,6 +13,7 @@ model_2 : chamber
 2. 3d mesh  
 `$ gmsh`  
 Import STEP file from the tab above the Gmsh window  
-`Tools > Options > Mesh > 2D element faces : ON`  
-3d mesh from the tree on left side  
-`Modules > Mesh > 3D`  
+The size of the element can be set in the following items  
+`Tools > Options > Mesh > General > Min/Max element size`  
+
+![mesh_size](https://user-images.githubusercontent.com/96818662/147881682-f2ef53ad-5890-4eb2-ab01-f4d754befeae.png)
