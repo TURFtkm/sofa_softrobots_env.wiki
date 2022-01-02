@@ -4,7 +4,7 @@
 
 
 # S.1. SOFA constraction
-1. Download the binaries of SOFA with SoftRobots plugins from  [GitHub(SoftRobots)](https://github.com/SofaDefrost/SoftRobots/releases) (I downloaded **SOFA_v20.12.02_Defrost_Linux.zip**) <br>
+1. Download the binaries of SOFA with SoftRobots plugins from  [GitHub(SoftRobots)](https://github.com/SofaDefrost/SoftRobots/releases) (I downloaded **SOFA_v20.12.02_Defrost_Linux.zip**)  
 `/home/user/sofa`
 
 2. Install **libopengl0** <br>
