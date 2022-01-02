@@ -38,61 +38,61 @@ Export in **.stp**(.step) and **.stl** format.
 
 ![3dcad](https://user-images.githubusercontent.com/96818662/147666624-4ec590ca-b4e8-4c41-9a45-6cd4551b7d2c.png)
 
-2. Get the software you need to mesh <br>
-Here I will use [gmsh](https://gmsh.info). <br>
-`$ cd ~/Downloads` <br>
-`$ wget https://gmsh.info/bin/Linux/gmsh-4.9.2-Linux64.tgz` <br>
-`$ tar zxvf gmsh-4.9.2-Linux64.tgz` <br>
-`$ cd gmsh-4.9.2-Linux64` <br>
-`$ sudo su` <br>
-`$ cp bin/gmsh /usr/bin/` <br>
-`$ cp -r share/doc/gmsh /usr/share/doc/` <br>
-`$ cp share/man/man1/gmsh.1 /usr/share/man/man1/` <br>
-`$ gmsh -version` <br>
+2. Get the software you need to mesh  
+Here I will use [gmsh](https://gmsh.info).  
+`$ cd ~/Downloads`  
+`$ wget https://gmsh.info/bin/Linux/gmsh-4.9.2-Linux64.tgz`  
+`$ tar zxvf gmsh-4.9.2-Linux64.tgz`  
+`$ cd gmsh-4.9.2-Linux64`  
+`$ sudo su`  
+`$ cp bin/gmsh /usr/bin/`  
+`$ cp -r share/doc/gmsh /usr/share/doc/`  
+`$ cp share/man/man1/gmsh.1 /usr/share/man/man1/`  
+`$ gmsh -version`  
 
-2. Run Gmsh <br>
-`$ gmsh` <br>
-Import STEP file from the tab above the Gmsh window <br>
-`File > Merge...` <br>
+2. Run Gmsh  
+`$ gmsh`  
+Import STEP file from the tab above the Gmsh window  
+`File > Merge...`  
 
-3. 3d mesh <br>
-Import STEP file from the tab above the Gmsh window <br>
-`Tools > Options > Mesh > 2D element faces : ON` <br>
-3d mesh from the tree on left side <br>
-`Modules > Mesh > 3D` <br>
+3. 3d mesh  
+Import STEP file from the tab above the Gmsh window  
+`Tools > Options > Mesh > 2D element faces : ON`  
+3d mesh from the tree on left side  
+`Modules > Mesh > 3D`  
 
 ![gmsh_3dmesh2](https://user-images.githubusercontent.com/96818662/147673320-e52705d0-d599-427a-bfcb-d00309507f17.png)
 ![mesh_3d](https://user-images.githubusercontent.com/96818662/147673486-c429a129-1352-4bc1-a131-345c84dbab5b.png)
 
-4. Export to volume mesh file <br>
-Export in **.vtk** format. <br>
-`File > Export...` <br>
-`Format : Mesh-VTK(*.vtk), Filename : filename.vtk` <br>
-`VTK Options : Format : Binary` <br>
+4. Export to volume mesh file  
+Export in **.vtk** format.  
+`File > Export...`  
+`Format : Mesh-VTK(*.vtk), Filename : filename.vtk`  
+`VTK Options : Format : Binary`  
 
 
 # S.3. Check the meshed model
-1. Create **.pyscn** file for checking **volume mesh file (.vtk)**<br>
-Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/mesh_check.pyscn).
+1. Create **.pyscn** file for checking **volume mesh file (.vtk)**  
+Use this sample file : ["mesh_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/mesh_check.pyscn).  
 
-**--- note : If you use your own pyscn, don't forget to write the following two lines first! ---** <br>
-`import sys` <br>
-`sys.path.append("/home/takumi/sofa/plugins/STLIB/python")` <br>
+**--- note : If you use your own pyscn, don't forget to write the following two lines first! ---**  
+`import sys`  
+`sys.path.append("/home/takumi/sofa/plugins/STLIB/python")`  
 
 2. Load and run pyscn
 
 ![mesh_pyscn](https://user-images.githubusercontent.com/96818662/147675361-135c3657-86d6-41fd-ba77-d9d80bded4be.png)
 
-3. Create **.pyscn** file for checking the consistency of the coordinate systems of **volume mesh file (.vtk)** and **surface mesh file (.stl)**<br>
-Use this sample file : ["volume_surface_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/volume_surface_check.pyscn).
+3. Create **.pyscn** file for checking the consistency of the coordinate systems of **volume mesh file (.vtk)** and **surface mesh file (.stl)**  
+Use this sample file : ["volume_surface_check.pyscn"](https://github.com/TURFtkm/sofa_softrobots_env/blob/main/volume_surface_check.pyscn).  
 
-4. Load and run pyscn <br>
-If successful, it will look like this. <br>
+4. Load and run pyscn  
+If successful, it will look like this.  
 
 ![vol_sur_check2](https://user-images.githubusercontent.com/96818662/147680130-ac32e37c-e42f-4438-b605-a12fe800f72d.png)
 
-* Failure Example 1 : The orientation of the coordinate system is different<br>
-Recheck your modeling coordinate system. <br>
+* Failure Example 1 : The orientation of the coordinate system is different  
+Recheck your modeling coordinate system.  
 
 ![vol_sur_check3](https://user-images.githubusercontent.com/96818662/147681721-1e743526-bbc7-469d-9dcb-ca60a6a1d0ab.png)
 
