@@ -66,7 +66,7 @@ To make the elements more visible, you can change the settings.
 ![gmsh_3dmesh2](https://user-images.githubusercontent.com/96818662/147673320-e52705d0-d599-427a-bfcb-d00309507f17.png)
 
 
-4. 3d mesh
+4. 3d mesh  
 3d mesh from the tree on left side  
 `Modules > Mesh > 3D`  
 
