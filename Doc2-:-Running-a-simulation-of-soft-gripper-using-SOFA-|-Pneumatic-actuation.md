@@ -44,9 +44,9 @@ Determine the coordinates of the layer's vertices (diagonals).
 ![stiff_layer](https://user-images.githubusercontent.com/96818662/147884876-982027a2-0666-47b0-b039-a0d2531d414e.png)  
 
 3. Add a stiff layer
-From A and B coordinates, the layers are defined as follows : 
-`finger.createObject('BoxROI', name='boxROISubTopo', box=[-70, 20, -10, -5, 15, 10], drawBoxes=True, strict=False)`  
-Use the sample file : 
+From A and B coordinates, the layers are defined as follows :  
+`finger.createObject('BoxROI', name='boxROISubTopo', box=[-70, 20, -10, -5, 15, 10], drawBoxes=True, strict=False)`    
+Use the sample file :  
 
 ![step2](https://user-images.githubusercontent.com/96818662/147884899-57ae1a60-8879-4a57-a8cf-9d81ba8debcb.png)  
 
