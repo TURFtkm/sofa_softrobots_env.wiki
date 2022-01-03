@@ -57,8 +57,8 @@ Use the sample file : "step3.pyscn"
 
 ![step3](https://user-images.githubusercontent.com/96818662/147908402-7b116b6c-a77e-4f0a-b28c-bbe9f2c7a0c3.png)  
 
-* Failure Example : The chamber protrudes from the body.
-The object mesh may be too coarse.
+* Failure Example : The chamber protrudes from the body.  
+The object mesh may be too coarse.  
 Please recheck "chamber.stl".  
 
 ![step3_failed](https://user-images.githubusercontent.com/96818662/147908554-3e6781f9-8a89-4ceb-87dd-e65396bc1e1b.png)  
@@ -66,4 +66,4 @@ Please recheck "chamber.stl".
 ![chamber_stl_failed](https://user-images.githubusercontent.com/96818662/147908694-226ac3b5-aeb7-4bdd-88b6-f2d91157dd55.png)
 ![chamber_stl](https://user-images.githubusercontent.com/96818662/147908709-1266e757-6ff6-47a5-ba0a-f2252e025f61.png)
 
-2. Simulate soft gripper
+2. Simulate soft gripper  
