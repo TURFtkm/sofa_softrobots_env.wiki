@@ -30,7 +30,7 @@ mesh_model : body
 
 # S.1. Load mesh model and Create object 
 1. Create body model  
-Use the sample file : 
+Use the sample file : "step1.pyscn"  
 
 ![step1](https://user-images.githubusercontent.com/96818662/147884316-e2d73af2-be1d-49b6-89c8-650f5b281536.png)  
 
@@ -44,8 +44,9 @@ Determine the coordinates of the layer's vertices (diagonals).
 3. Add a stiff layer  
 From A and B coordinates, the layers are defined as follows :  
 `finger.createObject('BoxROI', name='boxROISubTopo', box=[-70, 20, -10, -5, 15, 10], drawBoxes=True, strict=False)`    
-Use the sample file :  
+Use the sample file : "step2.pyscn"  
 
 ![step2](https://user-images.githubusercontent.com/96818662/147884899-57ae1a60-8879-4a57-a8cf-9d81ba8debcb.png)  
 
-4. 
+4. Simulate a soft finger  
+Use the sample file : "step3.pyscn"  
