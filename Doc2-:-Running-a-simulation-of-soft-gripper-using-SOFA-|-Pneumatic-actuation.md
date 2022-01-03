@@ -37,13 +37,13 @@ Use the sample file : "step1.pyscn"
 2. Create a stiff layer  
 Determine the coordinates of the layer's vertices (diagonals).  
 `A (X,Y,Z) = (-72.5, 20, -7.5)` 
-`B (X,Y,Z) = (-5, 15, 7.5)`  
+`B (X,Y,Z) = (-7.5, 17.5, 7.5)`  
 
 ![stiff_layer2](https://user-images.githubusercontent.com/96818662/147905368-bfdf20a1-4026-4d90-9e42-7e39b569ab48.png) 
 
 3. Add a stiff layer  
 From A and B coordinates, the layers are defined as follows :  
-`finger.createObject('BoxROI', name='boxROISubTopo', box=[-70, 20, -10, -5, 15, 10], drawBoxes=True, strict=False)`    
+`finger.createObject('BoxROI', name='boxROISubTopo', box=[-72.5, 20, -7.5, -7.5, 17.5, 7.5], drawBoxes=True, strict=False)`    
 Use the sample file : "step2.pyscn"  
 
 ![step2](https://user-images.githubusercontent.com/96818662/147884899-57ae1a60-8879-4a57-a8cf-9d81ba8debcb.png)  
