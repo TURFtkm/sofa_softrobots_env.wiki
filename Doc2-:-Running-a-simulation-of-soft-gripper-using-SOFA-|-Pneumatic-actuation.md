@@ -67,3 +67,8 @@ Please recheck "chamber.stl".
 ![chamber_stl](https://user-images.githubusercontent.com/96818662/147908709-1266e757-6ff6-47a5-ba0a-f2252e025f61.png)
 
 2. Simulate soft gripper  
+Grasping a object.
+Use the sample file : "step4.pyscn"
+
+![grasping](https://user-images.githubusercontent.com/96818662/147910694-7b4a4649-e378-4849-8983-97414c990af6.png)
+
