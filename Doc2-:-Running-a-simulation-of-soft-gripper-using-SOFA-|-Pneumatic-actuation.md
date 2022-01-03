@@ -36,7 +36,7 @@ Use the sample file : "step1.pyscn"
 
 2. Create a stiff layer  
 Determine the coordinates of the layer's vertices (diagonals).  
-`A (X,Y,Z) = (-70, 20, 10)` 
+`A (X,Y,Z) = (-72.5, 20, 7.5)` 
 `B (X,Y,Z) = (-5, 15, 10)`  
 
 ![stiff_layer2](https://user-images.githubusercontent.com/96818662/147905368-bfdf20a1-4026-4d90-9e42-7e39b569ab48.png) 
