@@ -39,7 +39,7 @@ Determine the coordinates of the layer's vertices (diagonals).
 `A (X,Y,Z) = (-70, 20, 10)` 
 `B (X,Y,Z) = (-5, 15, 10)`  
 
-![stiff_layer](https://user-images.githubusercontent.com/96818662/147884876-982027a2-0666-47b0-b039-a0d2531d414e.png)  
+![stiff_layer2](https://user-images.githubusercontent.com/96818662/147905368-bfdf20a1-4026-4d90-9e42-7e39b569ab48.png) 
 
 3. Add a stiff layer  
 From A and B coordinates, the layers are defined as follows :  
