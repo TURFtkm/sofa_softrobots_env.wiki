@@ -48,5 +48,11 @@ Use the sample file : "step2.pyscn"
 
 ![step2](https://user-images.githubusercontent.com/96818662/147884899-57ae1a60-8879-4a57-a8cf-9d81ba8debcb.png)  
 
-4. Simulate a soft finger  
+
+# S.2 Simulate soft gripper
+1. Simulate soft finger  
 Use the sample file : "step3.pyscn"  
+
+![step3](https://user-images.githubusercontent.com/96818662/147905954-cb7368d0-0594-4eaf-8112-abc1cb6b8fe0.png)
+
+2. Simulate soft gripper
